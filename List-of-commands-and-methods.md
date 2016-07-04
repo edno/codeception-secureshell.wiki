@@ -1,5 +1,3 @@
-# List of commands and methods
-
 ## Table of contents
 
 - [\Codeception\Extension\SecureShell](#class-codeceptionextensionsecureshell)
