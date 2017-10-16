@@ -1,8 +1,3 @@
-## Table of contents
-
-- [\Codeception\Extension\SecureShell](#class-codeceptionextensionsecureshell)
-
-<hr />
 ### Class: \Codeception\Extension\SecureShell
 
 | Visibility | Function |
